@@ -12,9 +12,9 @@ export const HeroSection = (): JSX.Element => {
   }, [])
 
   const handleContactClick = (): void => {
-    const phoneNumber = '+213123456789'
-    const message = 'Bonjour! Je suis intéressé(e) par vos services de décoration événementielle.'
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
+    const phoneNumber = '0799657178'
+    const message = 'Bonjour! Je suis intéressé(e) par vos services dentaires.'
+    const whatsappUrl = `https://wa.me/213${phoneNumber}?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, '_blank')
   }
 
@@ -30,13 +30,13 @@ export const HeroSection = (): JSX.Element => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
-          alt="Décoration événementielle élégante"
+          src="/picturs/nova.jpg"
+          alt="Nova Dental - Centre dentaire spécialisé en esthétique dentaire"
           fill
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900/80 via-red-900/60 to-slate-900/80"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-wood-900/80 via-gold-600/40 to-wood-900/80"></div>
       </div>
 
       {/* Content */}
@@ -48,20 +48,19 @@ export const HeroSection = (): JSX.Element => {
         >
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-7xl font-elegant font-bold text-white mb-6 leading-tight">
-            Perfect Events{' '}
-            <span className="text-red-400 animate-pulse">❤️</span>
+            Nova Dental
           </h1>
 
           {/* Subtitle */}
           <p className="text-xl sm:text-2xl lg:text-3xl text-gray-200 mb-8 font-light">
-            Décoration événementielle à Tlemcen
+            Centre dentaire spécialisé en esthétique dentaire
           </p>
 
           {/* Description */}
           <p className="text-lg sm:text-xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Transformez vos événements en moments inoubliables avec nos services de décoration 
-            personnalisés et élégants. Mariages, anniversaires, cérémonies - nous créons 
-            l&apos;ambiance parfaite pour vos occasions spéciales.
+            Spécialisé en esthétique dentaire et en traitement ODF, soins dentaires, et prothèse. 
+            Nous offrons des soins de qualité supérieure dans un environnement moderne et confortable 
+            pour vous redonner le sourire parfait.
           </p>
 
           {/* CTA Buttons */}
@@ -69,28 +68,28 @@ export const HeroSection = (): JSX.Element => {
             <button
               onClick={handleContactClick}
               onKeyDown={handleKeyDown}
-              className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-red-300 focus:ring-opacity-50 shadow-lg hover:shadow-xl"
+              className="bg-gold-600 hover:bg-gold-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-gold-300 focus:ring-opacity-50 shadow-lg hover:shadow-xl"
               aria-label="Contactez-nous sur WhatsApp"
               tabIndex={0}
             >
-              📞 Réserver Maintenant
+              📞 Prendre Rendez-vous
             </button>
             
             <Link
               href="/gallery"
               className="border-2 border-white text-white hover:bg-white hover:text-slate-900 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-white focus:ring-opacity-50"
             >
-              🖼️ Voir Nos Réalisations
+              🖼️ Voir Nos Travaux
             </Link>
           </div>
 
           {/* Location Info */}
           <div className="mt-12 text-gray-300">
             <p className="text-lg">
-              📍 Disponible à Tlemcen et environs
+              📍 Frange maritime en face hôtel Santa Cruz
             </p>
             <p className="text-sm mt-2">
-              ✨ Services sur demande - Pas de paiement en ligne
+              ✨ Centre dentaire moderne - Soins de qualité
             </p>
           </div>
         </div>

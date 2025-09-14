@@ -6,13 +6,13 @@ export default function GalleryPage(): JSX.Element {
       <div className="max-w-7xl mx-auto">
         {/* Page Header */}
         <div className="text-center mb-16">
-          <h1 className="text-4xl sm:text-5xl font-elegant font-bold text-white mb-6">
-            Notre Galerie
+          <h1 className="text-4xl sm:text-5xl font-elegant font-bold text-wood-900 mb-6">
+            Nos Travaux
           </h1>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Découvrez nos réalisations en décoration événementielle. 
-            Chaque événement est unique et nous mettons tout notre savoir-faire 
-            pour créer des moments inoubliables.
+          <p className="text-xl text-wood-700 max-w-3xl mx-auto">
+            Découvrez nos réalisations en esthétique dentaire et traitement ODF. 
+            Chaque sourire est unique et nous mettons tout notre savoir-faire 
+            pour créer des transformations exceptionnelles.
           </p>
         </div>
 

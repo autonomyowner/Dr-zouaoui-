@@ -15,9 +15,9 @@ export const WhatsAppButton = (): JSX.Element => {
   }, [])
 
   const handleWhatsAppClick = (): void => {
-    const phoneNumber = '+213123456789' // Replace with actual phone number
-    const message = 'Bonjour! Je suis intéressé(e) par vos services de décoration événementielle.'
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
+    const phoneNumber = '0799657178' // Nova Dental phone number
+    const message = 'Bonjour! Je souhaite prendre rendez-vous pour une consultation dentaire.'
+    const whatsappUrl = `https://wa.me/213${phoneNumber}?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, '_blank')
   }
 

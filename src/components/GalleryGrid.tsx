@@ -14,66 +14,66 @@ type GalleryItem = {
 const galleryItems: GalleryItem[] = [
   {
     id: '1',
-    title: 'Mariage Élégant',
-    category: 'Mariage',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Décoration romantique et élégante pour un mariage de rêve'
+    title: 'Transformation Avant/Après',
+    category: 'Esthétique Dentaire',
+    image: '/picturs/beforeaftersamepic.jpg',
+    description: 'Résultat exceptionnel d\'un traitement d\'esthétique dentaire'
   },
   {
     id: '2',
-    title: 'Anniversaire 50 ans',
-    category: 'Anniversaire',
-    image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Célébration chaleureuse avec décoration personnalisée'
+    title: 'Sourire Éclatant',
+    category: 'Blanchiment',
+    image: '/picturs/sg.jpg',
+    description: 'Blanchiment dentaire professionnel pour un sourire radieux'
   },
   {
     id: '3',
-    title: 'Cérémonie Religieuse',
-    category: 'Cérémonie',
-    image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Décoration solennelle et respectueuse'
+    title: 'Traitement ODF',
+    category: 'Orthodontie',
+    image: '/picturs/sgg.jpg',
+    description: 'Correction orthodontique pour un alignement parfait'
   },
   {
     id: '4',
-    title: 'Mariage Traditionnel',
-    category: 'Mariage',
-    image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Mélange parfait entre tradition et modernité'
+    title: 'Prothèse Dentaire',
+    category: 'Prothèse',
+    image: '/picturs/cb.jpg',
+    description: 'Prothèse dentaire de haute qualité et esthétique'
   },
   {
     id: '5',
-    title: 'Anniversaire Enfant',
-    category: 'Anniversaire',
-    image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Décoration colorée et festive pour les petits'
+    title: 'Sourire Naturel',
+    category: 'Esthétique',
+    image: '/picturs/s1.jpg',
+    description: 'Restauration naturelle et harmonieuse'
   },
   {
     id: '6',
-    title: 'Cérémonie Officielle',
-    category: 'Cérémonie',
-    image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Ambiance solennelle et professionnelle'
+    title: 'Traitement Complet',
+    category: 'Soins Dentaires',
+    image: '/picturs/s2.jpg',
+    description: 'Traitement complet pour une santé bucco-dentaire optimale'
   },
   {
     id: '7',
-    title: 'Mariage Moderne',
-    category: 'Mariage',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Design contemporain et épuré'
+    title: 'Résultat Final',
+    category: 'Esthétique',
+    image: '/picturs/s6.jpg',
+    description: 'Transformation complète avec des résultats durables'
   },
   {
     id: '8',
-    title: 'Anniversaire Adulte',
-    category: 'Anniversaire',
-    image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Élégance et sophistication pour les grandes occasions'
+    title: 'Avant Traitement',
+    category: 'Consultation',
+    image: '/picturs/5tranformation before.jpg',
+    description: 'État initial avant le début du traitement'
   },
   {
     id: '9',
-    title: 'Cérémonie Familiale',
-    category: 'Cérémonie',
-    image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    description: 'Chaleur familiale et traditions respectées'
+    title: 'Après Traitement',
+    category: 'Résultat',
+    image: '/picturs/5tranformation after.jpg',
+    description: 'Résultat final après traitement complet'
   }
 ]
 
@@ -126,7 +126,7 @@ export const GalleryGrid = (): JSX.Element => {
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-wood-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 
                 {/* Overlay Content */}
                 <div className="absolute bottom-0 left-0 right-0 p-4 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
@@ -142,7 +142,7 @@ export const GalleryGrid = (): JSX.Element => {
                 </div>
 
                 {/* Zoom Icon */}
-                <div className="absolute top-4 right-4 bg-red-600/90 backdrop-blur-sm rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="absolute top-4 right-4 bg-gold-600/90 backdrop-blur-sm rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <svg
                     className="w-5 h-5 text-white"
                     fill="none"
@@ -175,7 +175,7 @@ export const GalleryGrid = (): JSX.Element => {
             {/* Close Button */}
             <button
               onClick={handleCloseLightbox}
-              className="absolute top-4 right-4 z-10 bg-red-600 hover:bg-red-700 text-white rounded-full p-2 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-red-300 focus:ring-opacity-50"
+              className="absolute top-4 right-4 z-10 bg-gold-600 hover:bg-gold-700 text-white rounded-full p-2 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-gold-300 focus:ring-opacity-50"
               aria-label="Fermer la galerie"
             >
               <svg
@@ -196,7 +196,7 @@ export const GalleryGrid = (): JSX.Element => {
             {/* Navigation Buttons */}
             <button
               onClick={handlePrevious}
-              className="absolute left-4 top-1/2 transform -translate-y-1/2 z-10 bg-red-600 hover:bg-red-700 text-white rounded-full p-3 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-red-300 focus:ring-opacity-50"
+              className="absolute left-4 top-1/2 transform -translate-y-1/2 z-10 bg-gold-600 hover:bg-gold-700 text-white rounded-full p-3 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-gold-300 focus:ring-opacity-50"
               aria-label="Image précédente"
             >
               <svg
@@ -216,7 +216,7 @@ export const GalleryGrid = (): JSX.Element => {
 
             <button
               onClick={handleNext}
-              className="absolute right-4 top-1/2 transform -translate-y-1/2 z-10 bg-red-600 hover:bg-red-700 text-white rounded-full p-3 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-red-300 focus:ring-opacity-50"
+              className="absolute right-4 top-1/2 transform -translate-y-1/2 z-10 bg-gold-600 hover:bg-gold-700 text-white rounded-full p-3 transition-colors duration-200 focus:outline-none focus:ring-4 focus:ring-gold-300 focus:ring-opacity-50"
               aria-label="Image suivante"
             >
               <svg
@@ -245,11 +245,11 @@ export const GalleryGrid = (): JSX.Element => {
               />
               
               {/* Image Info */}
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-6 rounded-b-lg">
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-wood-900/80 to-transparent p-6 rounded-b-lg">
                 <h3 className="text-2xl font-elegant font-semibold text-white mb-2">
                   {selectedImage.title}
                 </h3>
-                <p className="text-red-400 font-medium mb-2">
+                <p className="text-gold-400 font-medium mb-2">
                   {selectedImage.category}
                 </p>
                 <p className="text-gray-200">

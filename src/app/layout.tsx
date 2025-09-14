@@ -17,32 +17,32 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Perfect Events ❤️ - Décoration événementielle à Tlemcen',
-  description: 'Décoration événementielle et organisation d\'événements à Tlemcen. Services personnalisés et élégants pour vos événements spéciaux.',
-  keywords: 'décoration événementielle, Tlemcen, événements, mariage, anniversaire, cérémonie, organisation événements',
-  authors: [{ name: 'Perfect Events' }],
-  creator: 'Perfect Events',
-  publisher: 'Perfect Events',
+  title: 'Nova Dental - Centre dentaire spécialisé en esthétique dentaire',
+  description: 'Centre dentaire spécialisé en esthétique dentaire et en traitement ODF, soins dentaires, et prothèse. Frange maritime en face hôtel Santa Cruz.',
+  keywords: 'dentiste, esthétique dentaire, traitement ODF, soins dentaires, prothèse, Oran, centre dentaire, Nova Dental',
+  authors: [{ name: 'Nova Dental' }],
+  creator: 'Nova Dental',
+  publisher: 'Nova Dental',
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://perfect-events-tlemcen.com'),
+  metadataBase: new URL('https://novadental-center.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Perfect Events ❤️ - Décoration événementielle à Tlemcen',
-    description: 'Décoration événementielle et organisation d\'événements à Tlemcen. Services personnalisés et élégants pour vos événements spéciaux.',
-    url: 'https://perfect-events-tlemcen.com',
-    siteName: 'Perfect Events',
+    title: 'Nova Dental - Centre dentaire spécialisé en esthétique dentaire',
+    description: 'Centre dentaire spécialisé en esthétique dentaire et en traitement ODF, soins dentaires, et prothèse. Frange maritime en face hôtel Santa Cruz.',
+    url: 'https://novadental-center.com',
+    siteName: 'Nova Dental',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Perfect Events - Décoration événementielle à Tlemcen',
+        alt: 'Nova Dental - Centre dentaire spécialisé en esthétique dentaire',
       },
     ],
     locale: 'fr_DZ',
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Perfect Events ❤️ - Décoration événementielle à Tlemcen',
-    description: 'Décoration événementielle et organisation d\'événements à Tlemcen. Services personnalisés et élégants pour vos événements spéciaux.',
+    title: 'Nova Dental - Centre dentaire spécialisé en esthétique dentaire',
+    description: 'Centre dentaire spécialisé en esthétique dentaire et en traitement ODF, soins dentaires, et prothèse. Frange maritime en face hôtel Santa Cruz.',
     images: ['/og-image.jpg'],
   },
   robots: {
